@@ -3,7 +3,7 @@
   <h1>nothing boilerplate</h1>
   <p><strong>A starter app for products built with getnothing.</strong></p>
   <p>React 19, nothing ui with a theme in one CSS file, nothing icons, strict TypeScript, oxlint, oxfmt and Vitest.</p>
-  <p><a href="https://getnothing.github.io/boilerplate/">Website</a> · <a href="https://getnothing.github.io/boilerplate/">Docs</a> · <a href="https://github.com/getnothing/boilerplate/commits/main">Changelog</a></p>
+  <p><a href="https://github.com/getnothing">getnothing</a> · <a href="https://github.com/getnothing/boilerplate/commits/main">Changelog</a></p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-44474a)](LICENSE)
 [![Built by AI](https://img.shields.io/badge/built%20by-AI%20agents-8ccfe8)](#-built-by-ai)
@@ -31,7 +31,7 @@ A starter app for products built with [getnothing](https://github.com/getnothing
 ## 🤖 Built by AI
 
 nothing boilerplate is written by AI coding agents ([Claude Code](https://claude.com/claude-code)) directed and reviewed by the
-getnothing maintainer. Every change goes through a pull request, tests and CI.
+getnothing maintainer. Every change goes through a pull request.
 
 ## 🤝 Contributing
 
