@@ -1,0 +1,9 @@
+{
+  "name": "@getnothing/boilerplate",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A starter app wired with nothing ui, its themes and icons: clone it and ship.",
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "git+https://github.com/getnothing/boilerplate.git" }
+}
